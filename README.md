@@ -15,8 +15,8 @@ I'm a software engineer in Tampa. I've shipped cloud software for GE smart refri
 
 A grim medieval game on Roblox, written in Luau and still in development. You start in a walled city, and every gate leads somewhere different: a story, an arena, land of your own, or the forest below.
 
-<a href="https://cdn.jsdelivr.net/gh/StrBoll/StrBoll@16f5fe3400102cbf8d42c4c102b5e0a8e0058eae/assets/kings-and-outlaws-hunting.mp4"><img src="assets/hunting-hd.webp" width="100%" alt="Gameplay from Kings and Outlaws: an arrow brings down a red deer, a bear charges, a wolf pack attacks, and a wounded deer runs past the title"></a>
-<p align="center"><sub>Hunting in the Wildwood. <a href="https://cdn.jsdelivr.net/gh/StrBoll/StrBoll@16f5fe3400102cbf8d42c4c102b5e0a8e0058eae/assets/kings-and-outlaws-hunting.mp4">Watch it with sound</a></sub></p>
+<a href="https://cdn.jsdelivr.net/gh/StrBoll/StrBoll@9ada005e8c10914c1ed98a53812051afa05abb83/assets/kings-and-outlaws-hunting.mp4"><img src="assets/hunting-hd.webp" width="100%" alt="Gameplay from Kings and Outlaws: an arrow brings down a red deer, a bear charges, a wolf pack attacks, and a wounded deer runs past the title"></a>
+<p align="center"><sub>Hunting in the Wildwood. <a href="https://cdn.jsdelivr.net/gh/StrBoll/StrBoll@9ada005e8c10914c1ed98a53812051afa05abb83/assets/kings-and-outlaws-hunting.mp4">Watch it with sound</a></sub></p>
 
 - **Animals that listen.** A meter shows how much noise you're making and when game is close enough to hear it
 - **Animals that fight back.** Bears charge, wolves hunt in packs, and after dark worse things come looking for you
