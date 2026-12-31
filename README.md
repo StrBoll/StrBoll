@@ -74,7 +74,7 @@ I've been a software development instructor at [iCode Westchase](https://icodesc
 - **They stick with it.** More than 10% take four or more classes in a row
 - **Parents notice.** Three have asked me for private tutoring
 
-Outside class, I'm building [my own Roblox game](#the-game-im-building-kings-and-outlaws) in Luau, Roblox's version of it.
+Outside class, I'm building [my own Roblox game](#the-game-im-building-kings-and-outlaws) in Luau, Roblox's version of Lua.
 
 ## What I've built
 
