@@ -11,6 +11,18 @@
 
 I'm a software engineer in Tampa. I've shipped cloud software for GE smart refrigerators, co-founded an investing startup and led its engineering as CTO, and taught more than 150 students to code. I finish my computer science degree at the University of Florida in spring 2027.
 
+## The game I'm building: Kings and Outlaws
+
+A grim medieval game on Roblox, written in Luau and still in development. You start in a walled city, and every gate leads somewhere different: a story, an arena, land of your own, or the forest below.
+
+<a href="https://github.com/StrBoll/StrBoll/blob/main/assets/kings-and-outlaws-hunting.mp4"><img src="assets/kings-and-outlaws-hunting.webp" width="100%" alt="Gameplay from Kings and Outlaws: an arrow brings down a red deer, a bear charges, a wolf pack attacks, and a wounded deer runs past the title"></a>
+<p align="center"><sub>Hunting in the Wildwood. <a href="https://github.com/StrBoll/StrBoll/blob/main/assets/kings-and-outlaws-hunting.mp4">Watch it with sound</a></sub></p>
+
+- **Animals that listen.** A meter shows how much noise you're making and when game is close enough to hear it
+- **Animals that fight back.** Bears charge, wolves hunt in packs, and after dark worse things come looking for you
+- **72 kinds of beast** across seven lands, from hares to monsters
+- **Six fighting classes,** each built around its own weapon
+
 ## Where I've worked
 
 Every card opens that part of my website.
