@@ -64,6 +64,18 @@ Every card opens that part of my website.
 
 </details>
 
+## Teaching at iCode Westchase
+
+<a href="https://icodeschool.com/westchase-fl/"><img src="assets/teaching.svg" width="100%" alt="Lua code beside the blocky game it runs. 150+ students taught, and 10%+ take four or more classes in a row"></a>
+
+I've been a software development instructor at [iCode Westchase](https://icodeschool.com/westchase-fl/) in the Tampa area since March 2025. I teach kids Java and Lua by helping them build things they already care about, like Minecraft and Roblox games.
+
+- **They come back.** Most students return for a second course
+- **They stick with it.** More than 10% take four or more classes in a row
+- **Parents notice.** Three have asked me for private tutoring
+
+Outside class, I'm building [my own Roblox game](#the-game-im-building-kings-and-outlaws) in Luau, Roblox's version of it.
+
 ## What I've built
 
 <p align="center">
