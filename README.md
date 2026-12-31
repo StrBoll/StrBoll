@@ -15,7 +15,7 @@ I'm a software engineer in Tampa, finishing my computer science degree at the Un
 
 ### Projects
 
-| | |
+| Project | What it does |
 |:--|:--|
 | **[Atlas](https://github.com/StrBoll/IBM-Hackathon)** | Predicts how hospital demand shifts after a hurricane. IBM Hackathon winner, built by a team of four.<br><sub>PyTorch · FastAPI · React · IBM watsonx</sub> |
 | **[Blockchain voting](https://github.com/StrBoll/Blockchain_Voting)** | A voting ledger written from scratch, with eight threads racing to mine each block.<br><sub>C++ · OpenSSL · Drogon · PostgreSQL · React</sub> |
